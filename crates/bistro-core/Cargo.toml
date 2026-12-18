@@ -1,0 +1,8 @@
+[package]
+name = "bistro-core"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Menu and order-estimate engine for the 11:11 BISTRO landing page"
+
+[dependencies]
